@@ -1,11 +1,10 @@
 import React from "react";
+import Body from "./components/Body.jsx";
 
 function App() {
   return (
     <div>
-      <h1>Welcome to React with Vite!</h1>
-      <p>My first React application.</p>
-      <button>Click Me</button>
+      <Body/>
     </div>
   );
 }
