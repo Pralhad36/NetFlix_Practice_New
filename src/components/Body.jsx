@@ -6,7 +6,6 @@ import Browse from './Browse'
 
 const Body = () => {
 
-    console.log("Body Showed")
 
     const AppRouter = createBrowserRouter(
       [
